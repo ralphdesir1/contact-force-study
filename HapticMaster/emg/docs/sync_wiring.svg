@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 720" font-family="Segoe UI, Arial, sans-serif" font-size="15">
+  <rect width="1180" height="720" fill="#ffffff"/>
+  <text x="590" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#222">HM sync wiring: Pico 2, 4N35, VGA cable, Porti7 TRIG</text>
+
+  <!-- Porti7 box (top left) -->
+  <rect x="30" y="90" width="240" height="110" rx="10" fill="#fff3e0" stroke="#c80" stroke-width="1.5"/>
+  <text x="150" y="115" text-anchor="middle" font-weight="bold" fill="#642">Porti7 TRIG (LEMO cable)</text>
+  <text x="150" y="140" text-anchor="middle" fill="#642" font-size="13">centre wire = Pico GP15</text>
+  <text x="150" y="160" text-anchor="middle" fill="#642" font-size="13">braid / shell = Pico GND</text>
+  <text x="150" y="182" text-anchor="middle" fill="#642" font-size="13">TRIG is isolated, no optocoupler</text>
+
+  <!-- LEMO links Pico -> Porti7 -->
+  <line x1="90" y1="240" x2="90" y2="200" stroke="#161" stroke-width="3"/>
+  <line x1="200" y1="240" x2="200" y2="200" stroke="#111" stroke-width="3"/>
+  <text x="98" y="225" fill="#161" font-size="12">GP15 to centre</text>
+  <text x="208" y="225" fill="#111" font-size="12">GND to shell</text>
+
+  <!-- Pico box (left) -->
+  <rect x="30" y="240" width="240" height="220" rx="10" fill="#e8f5e9" stroke="#4a4" stroke-width="1.5"/>
+  <text x="150" y="265" text-anchor="middle" font-weight="bold" fill="#163">Pico 2</text>
+  <text x="150" y="284" text-anchor="middle" fill="#163" font-size="12">(sits in the breadboard, drawn apart)</text>
+  <circle cx="270" cy="300" r="6" fill="#161"/>
+  <text x="255" y="304" text-anchor="end" fill="#163" font-size="13">GP14 = pin 19 (drives the LED)</text>
+  <rect x="264" y="344" width="12" height="12" fill="#111"/>
+  <text x="255" y="354" text-anchor="end" fill="#163" font-size="13">GND = pin 18, square pad</text>
+  <text x="255" y="372" text-anchor="end" fill="#163" font-size="12">(just above GP14; GP15 = pin 20 is below GP14)</text>
+  <text x="150" y="410" text-anchor="middle" fill="#163" font-size="13">USB cable to the laptop</text>
+  <text x="150" y="430" text-anchor="middle" fill="#163" font-size="12">(power + serial log); GP14 and GP15 carry the same pattern</text>
+
+  <!-- Breadboard -->
+  <rect x="300" y="240" width="520" height="320" rx="10" fill="#fdf6e3" stroke="#b9a" stroke-width="1.5"/>
+  <text x="560" y="262" text-anchor="middle" font-weight="bold" fill="#333">Breadboard</text>
+  <line x1="565" y1="275" x2="565" y2="545" stroke="#c9b" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="565" y="555" text-anchor="middle" fill="#987" font-size="12">middle trench</text>
+
+  <!-- 4N35 chip across the trench -->
+  <rect x="520" y="330" width="90" height="130" rx="6" fill="#333"/>
+  <circle cx="531" cy="343" r="4" fill="#fff"/>
+  <text x="565" y="400" text-anchor="middle" fill="#fff" font-weight="bold">4N35</text>
+  <g stroke="#999" stroke-width="3">
+    <line x1="505" y1="345" x2="520" y2="345"/><line x1="505" y1="395" x2="520" y2="395"/><line x1="505" y1="445" x2="520" y2="445"/>
+    <line x1="610" y1="345" x2="625" y2="345"/><line x1="610" y1="395" x2="625" y2="395"/><line x1="610" y1="445" x2="625" y2="445"/>
+  </g>
+  <text x="498" y="324" text-anchor="end" fill="#222" font-size="13">1  LED +</text>
+  <text x="498" y="388" text-anchor="end" fill="#222" font-size="13">2  LED -</text>
+  <text x="498" y="438" text-anchor="end" fill="#888" font-size="13">3  empty</text>
+  <text x="632" y="338" fill="#888" font-size="13">6  empty</text>
+  <text x="632" y="388" fill="#222" font-size="13">5  collector</text>
+  <text x="632" y="438" fill="#222" font-size="13">4  emitter</text>
+  <text x="565" y="485" text-anchor="middle" fill="#a50" font-size="13" font-weight="bold">light bridge inside the 4N35</text>
+  <text x="565" y="502" text-anchor="middle" fill="#a50" font-size="13">no wire crosses from the Pico side to the HM side</text>
+
+  <!-- Pico side wires -->
+  <path d="M270 300 L 420 300 L 420 345 L 430 345" fill="none" stroke="#161" stroke-width="3"/>
+  <rect x="430" y="335" width="50" height="20" fill="#fff" stroke="#161" stroke-width="2"/>
+  <text x="455" y="350" text-anchor="middle" fill="#161" font-size="12">430 R</text>
+  <line x1="480" y1="345" x2="505" y2="345" stroke="#161" stroke-width="3"/>
+  <path d="M270 350 L 400 350 L 400 395 L 505 395" fill="none" stroke="#111" stroke-width="3"/>
+
+  <!-- HM side wires -->
+  <line x1="625" y1="395" x2="730" y2="395" stroke="#a00" stroke-width="3"/>
+  <rect x="730" y="385" width="50" height="20" fill="#fff" stroke="#a00" stroke-width="2"/>
+  <text x="755" y="400" text-anchor="middle" fill="#a00" font-size="11">470 k</text>
+  <line x1="780" y1="395" x2="850" y2="395" stroke="#a00" stroke-width="3"/>
+  <line x1="625" y1="445" x2="850" y2="445" stroke="#036" stroke-width="3"/>
+
+  <!-- Plug B box (right) -->
+  <rect x="850" y="330" width="300" height="230" rx="10" fill="#f5f5f5" stroke="#557" stroke-width="1.5"/>
+  <text x="1000" y="355" text-anchor="middle" font-weight="bold" fill="#223">Plug B, on the table</text>
+  <text x="1000" y="375" text-anchor="middle" fill="#334" font-size="13">female jumpers pushed onto pins 8 and 7</text>
+  <circle cx="850" cy="395" r="6" fill="#a00"/>
+  <text x="862" y="400" fill="#a00" font-size="13" font-weight="bold">pin 8</text>
+  <circle cx="850" cy="445" r="6" fill="#036"/>
+  <text x="862" y="450" fill="#036" font-size="13" font-weight="bold">pin 7</text>
+  <text x="1000" y="455" text-anchor="middle" fill="#666" font-size="12">plug face, wide row on top:</text>
+  <g fill="#999">
+    <circle cx="930" cy="474" r="4"/><circle cx="956" cy="474" r="4"/><circle cx="982" cy="474" r="4"/><circle cx="1008" cy="474" r="4"/><circle cx="1034" cy="474" r="4"/>
+    <circle cx="943" cy="496" r="4"/><circle cx="1021" cy="496" r="4"/><circle cx="1047" cy="496" r="4"/>
+    <circle cx="956" cy="518" r="4"/><circle cx="982" cy="518" r="4"/><circle cx="1008" cy="518" r="4"/><circle cx="1034" cy="518" r="4"/><circle cx="1060" cy="518" r="4"/>
+  </g>
+  <circle cx="969" cy="496" r="6" fill="#036"/>
+  <circle cx="995" cy="496" r="6" fill="#a00"/>
+  <text x="918" y="478" text-anchor="end" fill="#666" font-size="11">1..5</text>
+  <text x="1080" y="500" fill="#666" font-size="11">6..10</text>
+  <text x="1080" y="522" fill="#666" font-size="11">11..15</text>
+  <text x="1000" y="548" text-anchor="middle" fill="#a00" font-size="12">tape over all other pins, tape the plug to the table</text>
+
+  <!-- HM socket box (top right) -->
+  <rect x="850" y="90" width="300" height="140" rx="10" fill="#eef3f8" stroke="#557" stroke-width="1.5"/>
+  <text x="1000" y="115" text-anchor="middle" font-weight="bold" fill="#223">HM arm socket</text>
+  <text x="1000" y="137" text-anchor="middle" fill="#334" font-size="13">female HD15 under the arm, plug A goes in here</text>
+  <text x="1000" y="160" text-anchor="middle" fill="#a00">hole 8 = one side of the supply</text>
+  <text x="1000" y="180" text-anchor="middle" fill="#036">hole 7 = wiper</text>
+  <text x="1000" y="205" text-anchor="middle" fill="#666" font-size="13">box OFF when plugging or unplugging</text>
+  <line x1="1000" y1="230" x2="1000" y2="330" stroke="#222" stroke-width="6"/>
+  <text x="1012" y="285" fill="#222" font-size="13">VGA cable, kept whole</text>
+
+  <!-- legend -->
+  <text x="30" y="600" fill="#a00" font-size="13">red = one side of the HM supply (pin 8)</text>
+  <text x="30" y="620" fill="#036" font-size="13">blue = HM wiper (pin 7)</text>
+  <text x="30" y="640" fill="#161" font-size="13">green = Pico pattern (GP14 to the LED, GP15 to TRIG)</text>
+  <text x="30" y="660" fill="#111" font-size="13">black = Pico GND</text>
+  <text x="30" y="690" fill="#a00" font-size="14" font-weight="bold">Never connect green or black to red or blue. The 4N35 is the only thing between them.</text>
+</svg>

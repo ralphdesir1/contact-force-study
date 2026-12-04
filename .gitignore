@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+HapticMaster/emg/.venv/
+HapticMaster/emg/external/
+HapticMaster/emg/recordings/
+HapticMaster/emg/derived/
+HapticMaster/experiments/
+HapticMaster/study/dry_runs/
+HapticMaster/analysis_20261119_out/
